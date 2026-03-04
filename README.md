@@ -3,8 +3,6 @@
 A modern, responsive React application that displays users from the JSONPlaceholder API with a clean and professional UI.
 
 ## Features
-
-✨ **Modern UI** - Built with Tailwind CSS for a professional, dark-themed design
 📱 **Fully Responsive** - Works seamlessly on mobile, tablet, and desktop
 🔍 **Search Functionality** - Filter users by name, email, or company
 ⚡ **Loading States** - Animated skeleton loaders while fetching data
