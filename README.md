@@ -105,7 +105,6 @@ npm run build
 
 - **React 18** - UI library
 - **Vite** - Build tool
-- **Tailwind CSS** - Utility-first CSS framework
 - **JavaScript ES6+** - Modern JavaScript
 
 ## License
